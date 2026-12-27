@@ -6,6 +6,11 @@
 Java·Spring 서버부터 React 화면까지 직접 만드는 신입 풀스택 개발자입니다.
 배너의 캐릭터가 입은 옷과 탈것은 제가 '환승인생' 코스튬 상점에 넣으려고 디자인한 것입니다.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/activity-dark.svg">
+  <img src="images/activity-light.svg" width="100%" alt="프로젝트 활동: 커밋 수, 병합된 PR, 커밋한 날, 사용 언어">
+</picture>
+
 ## 프로젝트
 
 <table>
@@ -56,4 +61,4 @@ Java·Spring 서버부터 React 화면까지 직접 만드는 신입 풀스택 �
 - 한국정보교육원 자바 풀스택 과정 (2026.06 ~ 2026.12)
 - '환승인생'으로 한국정보교육원 프로젝트 최우수상 (2026.12)
 
-<sub>팀 저장소에서 <code>재영</code>, <code>kms</code>로 표시된 커밋도 모두 제가 작성했습니다.</sub>
+<sub>팀 저장소에서 <code>재영</code>, <code>kms</code>로 표시된 커밋도 모두 제가 작성했습니다. 활동 그림은 이 커밋까지 합쳐 <a href="scripts/activity.py">스크립트</a>로 세고, 매주 자동으로 갱신합니다.</sub>
