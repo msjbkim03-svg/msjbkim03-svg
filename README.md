@@ -15,7 +15,7 @@ Java·Spring 서버부터 React 화면까지 직접 만드는 신입 풀스택 �
 
 국가 통계로 한 사람의 일생을 살아 보는 웹 게임입니다. 3명 팀에서 요구사항 43개 중 21개를 맡아 그 기능의 서버와 화면을 함께 만들었고, 한국정보교육원 프로젝트 최우수상을 받았습니다.
 
-[서비스](https://www.nextlife.now) / [화면 코드](https://github.com/msjbkim03-svg/nextlife-frontend) / [서버 코드](https://github.com/msjbkim03-svg/lifeproject-backend) / [개인 고도화 v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3)
+[서비스](https://www.nextlife.now) / [서버 코드](https://github.com/msjbkim03-svg/nextlife-backend) / [화면 코드](https://github.com/msjbkim03-svg/nextlife-frontend) / [개인 고도화 v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3)
 
 <table>
   <tr>
@@ -85,7 +85,7 @@ Java·Spring 서버부터 React 화면까지 직접 만드는 신입 풀스택 �
 - **결제 금액 조작**: 서버가 금액을 다시 계산하고 PortOne의 실제 결제 금액과 같을 때만 예약을 저장했습니다. ([GOTT](https://github.com/msjbkim03-svg/GOTT#문제와-해결))
 - **훔친 토큰 재사용**: Refresh 토큰을 한 번 쓰면 교체하고, 이미 쓴 토큰이 뒤늦게 다시 오면 훔친 것으로 보고 그 회원의 토큰을 모두 지웁니다. ([v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3#문제와-해결))
 - **서버를 늘리면 갈라지는 채팅**: 접속자 명단을 Redis로 옮기고, 서버 두 대 상황을 테스트로 확인했습니다. ([v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3#채팅-구조))
-- **모두 같게 찍히는 IP**: nginx 뒤에서 어긋나던 로그인 실패 제한을 프록시 헤더 설정으로 고쳤습니다. ([환승인생](https://github.com/msjbkim03-svg/lifeproject-backend#문제와-해결))
+- **모두 같게 찍히는 IP**: nginx 뒤에서 어긋나던 로그인 실패 제한을 프록시 헤더 설정으로 고쳤습니다. ([환승인생](https://github.com/msjbkim03-svg/nextlife-backend#문제와-해결))
 
 ## 기술
 
