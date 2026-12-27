@@ -13,7 +13,7 @@ Java·Spring 서버부터 React 화면까지 직접 만드는 신입 풀스택 �
 
 ## 환승인생에서 만든 기능
 
-국가 통계로 한 사람의 일생을 살아 보는 웹 게임입니다. 3명 팀에서 요구사항 43개 중 21개를 맡아 서버와 화면을 모두 만들었고, 한국정보교육원 프로젝트 최우수상을 받았습니다.
+국가 통계로 한 사람의 일생을 살아 보는 웹 게임입니다. 3명 팀에서 요구사항 43개 중 21개를 맡아 그 기능의 서버와 화면을 함께 만들었고, 한국정보교육원 프로젝트 최우수상을 받았습니다.
 
 [서비스](https://www.nextlife.now) / [화면 코드](https://github.com/msjbkim03-svg/nextlife-frontend) / [서버 코드](https://github.com/msjbkim03-svg/lifeproject-backend) / [개인 고도화 v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3)
 
