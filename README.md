@@ -3,6 +3,8 @@
   <img src="images/banner-light.svg" width="100%" alt="김민승, 풀스택 개발자">
 </picture>
 
+**포트폴리오 사이트: [kimminseung03.github.io](https://kimminseung03.github.io)**
+
 Java·Spring 서버부터 React 화면까지 직접 만드는 신입 풀스택 개발자입니다.
 배너의 캐릭터가 입은 옷과 탈것은 제가 '환승인생' 코스튬 상점에 넣으려고 디자인한 것입니다.
 
