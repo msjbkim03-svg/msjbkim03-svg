@@ -1,4 +1,4 @@
-"""프로젝트 저장소의 커밋을 세어 images/activity-*.svg 를 만든다.
+"""프로젝트 저장소의 커밋을 세어 images/commits-*.svg 를 만든다.
 
 같은 커밋이 여러 저장소(팀 저장소, 포크, v3)에 들어 있으므로
 작성 시각과 제목이 같으면 한 번만 센다. 병합 커밋은 세지 않는다.
@@ -120,7 +120,7 @@ def main():
     if not data[0]:
         sys.exit('커밋을 찾지 못했습니다')
     for theme in THEMES:
-        with open(os.path.join(HERE, '..', 'images', f'activity-{theme}.svg'), 'w', encoding='utf-8') as f:
+        with open(os.path.join(HERE, '..', 'images', f'commits-{theme}.svg'), 'w', encoding='utf-8') as f:
             f.write(draw(theme, *data))
     print(data[0], data[1], len(data[2]), dict(data[3]))
 

@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img src="images/banner-light.svg" width="100%" alt="김민승, 풀스택 개발자">
+  <source media="(prefers-color-scheme: dark)" srcset="images/intro-dark.svg">
+  <img src="images/intro-light.svg" width="100%" alt="김민승, 풀스택 개발자">
 </picture>
 
 **포트폴리오**: [kimminseung03.github.io](https://kimminseung03.github.io)<br>
@@ -63,8 +63,8 @@
 ## 활동
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/activity-dark.svg">
-  <img src="images/activity-light.svg" width="100%" alt="프로젝트 활동: 커밋 수, 병합된 PR, 커밋한 날, 사용 언어">
+  <source media="(prefers-color-scheme: dark)" srcset="images/commits-dark.svg">
+  <img src="images/commits-light.svg" width="100%" alt="프로젝트 활동: 커밋 수, 병합된 PR, 커밋한 날, 사용 언어">
 </picture>
 
 <sub>팀 저장소에서 <code>재영</code>, <code>kms</code>로 표시된 커밋도 모두 제가 작성했습니다. 활동 그림은 이 커밋까지 합쳐 <a href="scripts/activity.py">스크립트</a>로 세고, 매주 자동으로 갱신합니다.</sub>

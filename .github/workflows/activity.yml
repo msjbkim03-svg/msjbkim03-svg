@@ -17,7 +17,7 @@ jobs:
       - run: python3 scripts/activity.py
       - name: 바뀌었을 때만 커밋
         run: |
-          git add images/activity-light.svg images/activity-dark.svg
+          git add images/commits-light.svg images/commits-dark.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
