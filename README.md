@@ -1,21 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/intro-dark.svg">
-  <img src="images/intro-light.svg" width="100%" alt="김민승, 풀스택 개발자">
-</picture>
+<img src="images/hero.svg" width="100%" alt="김민승, 풀스택 개발자. 화면부터 서버까지 직접 만듭니다">
 
-**포트폴리오**: [kimminseung03.github.io](https://kimminseung03.github.io)<br>
-**운영 중인 서비스**: [nextlife.now](https://www.nextlife.now)
+<p align="center">
+  <a href="https://kimminseung03.github.io"><img alt="포트폴리오 kimminseung03.github.io" src="https://img.shields.io/badge/포트폴리오-kimminseung03.github.io-1F4E8C?style=for-the-badge&labelColor=12294D"></a>
+  <a href="https://www.nextlife.now"><img alt="서비스 nextlife.now" src="https://img.shields.io/badge/서비스-nextlife.now-6D3FB0?style=for-the-badge&labelColor=43267A"></a>
+</p>
 
 로그인, 실시간 채팅, 결제 기능을 화면부터 서버까지 만들었습니다. 금액과 권한은 서버에서 다시 확인하고, 만든 뒤에도 문제를 찾아 고칩니다.
 
 ## 프로젝트
 
-| 프로젝트 | 맡은 일 | 저장소 |
-|---|---|---|
-| **환승인생** (2차, 3명)<br>국가 통계 기반 인생 시뮬레이션 웹 서비스 | 요구사항 43개 중 21개의 서버와 화면<br>한국정보교육원 프로젝트 최우수상 | [서버](https://github.com/msjbkim03-svg/lifeproject-backend) / [화면](https://github.com/msjbkim03-svg/lifeproject-frontend) |
-| **환승인생 v3** (고도화, 개인) | 로그인 토큰과 채팅을 Redis 기반으로 다시 설계<br>JUnit 테스트 32개 작성 | [서버](https://github.com/msjbkim03-svg/lifeproject-backend-v3) / [화면](https://github.com/msjbkim03-svg/lifeproject-frontend-v3) |
-| **환승인생 상용화 버전** (팀) | v3를 실제 서비스에 반영하고 보안 보강<br>JUnit 테스트 47개로 확대 | [서버](https://github.com/msjbkim03-svg/nextlife-backend) / [화면](https://github.com/msjbkim03-svg/nextlife-frontend) |
-| **GOTT** (1차, 4명)<br>국내 여행 숙소 예약 사이트 | 결제, 여행 플래너, 마이페이지 | [저장소](https://github.com/msjbkim03-svg/GOTT) |
+<p align="center">
+  <a href="https://github.com/msjbkim03-svg/lifeproject-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-life-dark.svg"><img src="images/card-life-light.svg" width="49%" alt="환승인생. 2차 프로젝트, 최우수상. 요구사항 43개 중 21개 담당"></picture></a>
+  <a href="https://github.com/msjbkim03-svg/lifeproject-backend-v3"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-v3-dark.svg"><img src="images/card-v3-light.svg" width="49%" alt="환승인생 v3. 고도화, 혼자 진행. 로그인 토큰 유효 시간 3시간에서 30분으로"></picture></a>
+  <a href="https://github.com/msjbkim03-svg/nextlife-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-live-dark.svg"><img src="images/card-live-light.svg" width="49%" alt="nextlife.now. 상용화 버전, 서비스 중. JUnit 테스트 47개"></picture></a>
+  <a href="https://github.com/msjbkim03-svg/GOTT"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-gott-dark.svg"><img src="images/card-gott-light.svg" width="49%" alt="GOTT. 1차 프로젝트. 결제, 여행 플래너, 마이페이지 담당"></picture></a>
+</p>
+
+카드를 누르면 서버 코드로 갑니다. 화면 코드: [환승인생](https://github.com/msjbkim03-svg/lifeproject-frontend), [환승인생 v3](https://github.com/msjbkim03-svg/lifeproject-frontend-v3), [상용화 버전](https://github.com/msjbkim03-svg/nextlife-frontend)
 
 ## 해결한 문제
 
@@ -53,12 +54,7 @@
 
 ## 기술
 
-| 분야 | 기술 |
-|---|---|
-| **서버** | <img alt="Java" src="https://img.shields.io/badge/Java-1F4E8C?style=flat-square&logo=openjdk&logoColor=white"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-1F4E8C?style=flat-square&logo=springboot&logoColor=white"> <img alt="Spring MVC" src="https://img.shields.io/badge/Spring%20MVC-1F4E8C?style=flat-square&logo=spring&logoColor=white"> <img alt="MyBatis" src="https://img.shields.io/badge/MyBatis-1F4E8C?style=flat-square"> <img alt="WebSocket" src="https://img.shields.io/badge/WebSocket-1F4E8C?style=flat-square"> |
-| **화면** | <img alt="React" src="https://img.shields.io/badge/React-1F4E8C?style=flat-square&logo=react&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1F4E8C?style=flat-square&logo=javascript&logoColor=white"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-1F4E8C?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS" src="https://img.shields.io/badge/CSS-1F4E8C?style=flat-square"> |
-| **데이터** | <img alt="Oracle" src="https://img.shields.io/badge/Oracle-1F4E8C?style=flat-square"> <img alt="Redis" src="https://img.shields.io/badge/Redis-1F4E8C?style=flat-square&logo=redis&logoColor=white"> |
-| **테스트, 도구** | <img alt="JUnit" src="https://img.shields.io/badge/JUnit-1F4E8C?style=flat-square&logo=junit5&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-1F4E8C?style=flat-square&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-1F4E8C?style=flat-square&logo=github&logoColor=white"> |
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tech-dark.svg"><img src="images/tech-light.svg" width="100%" alt="서버: Java, Spring Boot, Spring MVC, MyBatis, WebSocket. 화면: React, JavaScript, Vite, HTML5, CSS. 데이터와 배포: Oracle, Redis, nginx, GCP, Firebase. 테스트와 도구: JUnit, Git, GitHub"></picture>
 
 ## 활동
 

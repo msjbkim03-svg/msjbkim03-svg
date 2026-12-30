@@ -48,10 +48,10 @@ def collect(base):
 THEMES = {
     'light': dict(bg='#ffffff', line='#d5dde7', ink='#15181d', sub='#565e6b',
                   cells=['#edf2f8', '#bcd2ec', '#7fa8da', '#3f74b8', '#1f4e8c'],
-                  langs=['#1f4e8c', '#3f74b8', '#7fa8da', '#bcd2ec', '#8a94a3']),
+                  langs=['#1f4e8c', '#0f8a80', '#e07a3c', '#7d52c4', '#8a94a3']),
     'dark': dict(bg='#0d1117', line='#30363d', ink='#f0f6fc', sub='#9aa7b6',
                  cells=['#161f2d', '#274a78', '#3f74b8', '#7db1ea', '#cfe4fb'],
-                 langs=['#cfe4fb', '#7db1ea', '#4583c9', '#2f5a8f', '#71839c']),
+                 langs=['#7db1ea', '#5fd0c0', '#f5a46f', '#c0a0f0', '#71839c']),
 }
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif"
 
