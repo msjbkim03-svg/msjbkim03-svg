@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://kimminseung03.github.io"><img alt="포트폴리오 kimminseung03.github.io" src="https://img.shields.io/badge/포트폴리오-kimminseung03.github.io-1F4E8C?style=for-the-badge&labelColor=12294D"></a>
-  <a href="https://www.nextlife.now"><img alt="배포 주소 nextlife.now" src="https://img.shields.io/badge/배포%20주소-nextlife.now-6D3FB0?style=for-the-badge&labelColor=43267A"></a>
+  <a href="https://www.nextlife.now"><img alt="배포 주소 www.nextlife.now" src="https://img.shields.io/badge/배포%20주소-www.nextlife.now-6D3FB0?style=for-the-badge&labelColor=43267A"></a>
 </p>
 
 로그인, 실시간 채팅, 결제 기능을 화면부터 서버까지 만들었습니다. 팀으로 만든 환승인생은 배포까지 마쳤고, 지금은 상용화를 준비하고 있습니다. 금액과 권한은 서버에서 다시 확인하고, 만든 뒤에도 문제를 찾아 고칩니다.
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/msjbkim03-svg/lifeproject-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-life-dark.svg"><img src="images/card-life-light.svg" width="49%" alt="환승인생. 2차 프로젝트, 최우수상. 요구사항 43개 중 21개 담당"></picture></a>
   <a href="https://github.com/msjbkim03-svg/lifeproject-backend-v3"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-v3-dark.svg"><img src="images/card-v3-light.svg" width="49%" alt="환승인생 v3. 고도화, 혼자 진행. 로그인 토큰 유효 시간 3시간에서 30분으로"></picture></a>
-  <a href="https://github.com/msjbkim03-svg/nextlife-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-live-dark.svg"><img src="images/card-live-light.svg" width="49%" alt="nextlife.now. 배포 완료, 상용화 준비 중. JUnit 테스트 47개"></picture></a>
+  <a href="https://github.com/msjbkim03-svg/nextlife-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-live-dark.svg"><img src="images/card-live-light.svg" width="49%" alt="www.nextlife.now. 배포 완료, 상용화 준비 중. JUnit 테스트 47개"></picture></a>
   <a href="https://github.com/msjbkim03-svg/GOTT"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-gott-dark.svg"><img src="images/card-gott-light.svg" width="49%" alt="GOTT. 1차 프로젝트. 결제, 여행 플래너, 마이페이지 담당"></picture></a>
 </p>
 
@@ -22,7 +22,7 @@
 
 - **훔친 토큰 재사용**: Refresh 토큰을 한 번 쓰면 교체하고, 이미 쓴 토큰이 뒤늦게 다시 오면 훔친 것으로 보고 그 회원의 토큰을 모두 지웁니다. ([v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3#문제와-해결))
 - **서버를 늘리면 갈라지는 채팅**: 접속자 명단을 Redis로 옮기고, 서버 두 대 상황을 테스트로 확인했습니다. ([v3](https://github.com/msjbkim03-svg/lifeproject-backend-v3#채팅-구조))
-- **모두 같게 찍히는 IP**: nginx 뒤에서 어긋나던 로그인 실패 제한을 프록시 헤더 설정으로 고쳤습니다. ([환승인생](https://github.com/msjbkim03-svg/nextlife-backend#문제와-해결))
+- **모두 같게 찍히는 IP**: nginx 뒤에서 어긋나던 로그인 실패 제한을 프록시 헤더 설정으로 고쳤습니다. ([환승인생](https://github.com/msjbkim03-svg/lifeproject-backend#문제와-해결))
 - **결제 금액 조작**: 서버가 금액을 다시 계산하고 PortOne의 실제 결제 금액과 같을 때만 예약을 저장했습니다. ([GOTT](https://github.com/msjbkim03-svg/GOTT#문제와-해결))
 
 ## 만든 기능
